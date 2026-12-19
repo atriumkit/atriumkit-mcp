@@ -1,4 +1,6 @@
 # AtriumKit MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-atriumkit-atriumkit-mcp-0df8945c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-atriumkit-atriumkit-mcp-0df8945c)
+
 
 [AtriumKit](https://www.atriumkit.com) makes interactive product demos, step-by-step guides and
 videos from one recording. Its hosted MCP server lets an AI assistant work on your demos for you:
